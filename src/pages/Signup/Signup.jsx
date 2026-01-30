@@ -5,7 +5,6 @@ import { auth, db } from "../../firebase";
 import { createUserWithEmailAndPassword } from "firebase/auth";
 import { doc, setDoc, Timestamp } from "firebase/firestore";
 import toast from "react-hot-toast";
-import { validateName, validateEmail, validatePassword, validatePhone } from "../../utils/validation";
 import SignupUI from "./SignupUI";
 
 const Signup = () => {

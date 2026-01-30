@@ -14,6 +14,6 @@ export const validatePassword = (password) => {
 };
 
 export const validatePhone = (phone) => {
-  const phoneRegex = /^[\+]?[1-9][\d]{0,15}$/;
-  return phoneRegex.test(phone.replace(/[\s\-\(\)]/g, ''));
+  const phoneRegex = /^[+]?[1-9][\d]{0,15}$/; // Removed \ before +
+  return phoneRegex.test(phone.replace(/[\s\-()]/g, '')); // Removed \ before ( and )
 };

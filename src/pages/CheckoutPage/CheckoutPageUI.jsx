@@ -12,7 +12,7 @@ const CheckoutPageUI = ({
   handleBackToCart,
   handleContinueShopping
 }) => {
-  const navigate = useNavigate();
+  // const navigate = useNavigate();
 
   if (cart.length === 0) {
     return (
